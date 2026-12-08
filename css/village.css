@@ -1,0 +1,88 @@
+:root {
+  --sky-top: #101a3a;
+  --sky-bottom: #2b3f74;
+  --snow: #eef4fb;
+  --ink: #1d2233;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: linear-gradient(180deg, var(--sky-top), var(--sky-bottom));
+  color: #f4f7fb;
+  font-family: "Georgia", "Iowan Old Style", serif;
+  min-height: 100vh;
+}
+
+.banner {
+  text-align: center;
+  padding: 2.2rem 1rem 1rem;
+}
+
+.banner h1 {
+  margin: 0;
+  font-size: clamp(2rem, 5vw, 3.2rem);
+  letter-spacing: 0.02em;
+}
+
+.tagline {
+  margin: 0.5rem 0 0;
+  color: #c8d6f2;
+  font-style: italic;
+}
+
+main {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 0 1rem 3rem;
+}
+
+.village-frame {
+  background: linear-gradient(180deg, #16224a 0%, #24386b 62%, #33508c 100%);
+  border: 3px solid #f3e2c3;
+  border-radius: 14px;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
+  overflow: hidden;
+}
+
+#village {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.caption {
+  margin-top: 1.6rem;
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(243, 226, 195, 0.35);
+  border-radius: 12px;
+  padding: 1rem 1.4rem 1.2rem;
+}
+
+.caption h2 {
+  margin: 0 0 0.8rem;
+  font-size: 1.3rem;
+}
+
+.caption ul {
+  margin: 0;
+  padding-left: 1.2rem;
+  line-height: 1.7;
+}
+
+.caption li.empty { color: #c8d6f2; font-style: italic; }
+
+.caption strong { color: #ffd9a8; }
+
+footer {
+  margin-top: 1.4rem;
+  color: #b9c8e6;
+  font-size: 0.95rem;
+}
+
+code {
+  background: rgba(0, 0, 0, 0.3);
+  padding: 0.1rem 0.35rem;
+  border-radius: 4px;
+}

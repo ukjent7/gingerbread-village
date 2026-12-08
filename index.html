@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Gingerbread Village</title>
+<link rel="stylesheet" href="css/village.css" />
+</head>
+<body>
+<header class="banner">
+  <h1>Gingerbread Village</h1>
+  <p class="tagline">Built by a Factory workstream, one agent per house.</p>
+</header>
+
+<main>
+  <div class="village-frame">
+    <svg id="village" viewBox="0 0 1000 620" role="img"
+         aria-label="A gingerbread village on a snowy field"></svg>
+  </div>
+
+  <section class="caption">
+    <h2>The houses</h2>
+    <ul id="house-list">
+      <li class="empty">Loading the village...</li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>
+      Every house is one file, <code>houses/&lt;slug&gt;.json</code>, built by one
+      agent. The page has no build step and no dependencies.
+    </p>
+  </footer>
+</main>
+
+<script src="js/village.js"></script>
+</body>
+</html>

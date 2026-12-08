@@ -1,0 +1,14 @@
+{
+  "slug": "gingerbread-cottage",
+  "name": "Gingerbread Cottage",
+  "note": "The bakery of the village, its ovens warm until the last lantern goes out.",
+  "x": 50,
+  "y": 52,
+  "width": 200,
+  "height": 160,
+  "wall": "#d59a5f",
+  "roof": "#8c3b2a",
+  "icing": "#fdf6e8",
+  "candy": "#e0559a",
+  "smoke": true
+}
