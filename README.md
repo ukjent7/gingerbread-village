@@ -1,11 +1,23 @@
 # Gingerbread Village
 
-A gingerbread village, built by a Factory workstream with parallel agents.
+A gingerbread village, built by parallel Droid agents: one agent per house,
+nine houses in all.
 
 Every agent owns exactly one house. A house is a single data file, so no two
 agents ever touch the same file and the work merges without conflicts. A small
 generator turns the house files into the manifest the page reads, and the page
 itself is plain HTML, CSS and JavaScript with no build step and no dependencies.
+
+## How it was built
+
+The village is a direct application of the workstream pattern, minus the App:
+one brief (`BRIEF.md`), then eight agents working in parallel, each owning a
+single file, then a generator, a validator and a reviewer pass that fixed the
+layout and the overlaps.
+
+The scaffold in this repository was written first, so the agents only had to
+produce data, not code. That is what kept the parallel work conflict-free:
+file ownership was decided before anyone started.
 
 ## Look at it
 
