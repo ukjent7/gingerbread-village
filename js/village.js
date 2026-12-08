@@ -7,8 +7,8 @@
 (function () {
   "use strict";
 
-  var FIELD = { left: 0, right: 1000, top: 300, base: 545, depth: 150 };
-  var SCALE = 0.72;
+  var FIELD = { left: 0, right: 1000, top: 300, base: 535, depth: 165 };
+  var SCALE = 0.68;
   var MANIFEST = "houses/manifest.json";
 
   function el(name, attrs, parent) {

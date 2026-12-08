@@ -20,7 +20,7 @@
       "slug": "cocoa-chalet",
       "name": "Cocoa Chalet",
       "note": "Warm cocoa steams from a tall chimney while sugar icings swirl on the frosted roof.",
-      "x": 14,
+      "x": 22,
       "y": 30,
       "width": 190,
       "height": 155,
@@ -76,7 +76,7 @@
       "slug": "cocoa-pavilion",
       "name": "Cocoa Pavilion",
       "note": "Warm mugs of cocoa are served from a little open porch in the town square.",
-      "x": 60,
+      "x": 54,
       "y": 64,
       "width": 185,
       "height": 135,
@@ -101,20 +101,6 @@
       "smoke": false
     },
     {
-      "slug": "snowman-sweet-shop",
-      "name": "Snowman Sweet Shop",
-      "note": "A cheerful snowman hands out peppermint sticks and candy canes to every passerby.",
-      "x": 84,
-      "y": 65,
-      "width": 170,
-      "height": 125,
-      "wall": "#e8d7b8",
-      "roof": "#3f7d5a",
-      "icing": "#fdf6e8",
-      "candy": "#e0559a",
-      "smoke": false
-    },
-    {
       "slug": "candy-cane-cottage",
       "name": "Candy Cane Cottage",
       "note": "Candy canes climb the roof while gingerbread friends warm their mittens by the fire.",
@@ -126,6 +112,20 @@
       "roof": "#b3273f",
       "icing": "#fdf6e8",
       "candy": "#b3273f",
+      "smoke": false
+    },
+    {
+      "slug": "snowman-sweet-shop",
+      "name": "Snowman Sweet Shop",
+      "note": "A cheerful snowman hands out peppermint sticks and candy canes to every passerby.",
+      "x": 88,
+      "y": 65,
+      "width": 170,
+      "height": 125,
+      "wall": "#e8d7b8",
+      "roof": "#3f7d5a",
+      "icing": "#fdf6e8",
+      "candy": "#e0559a",
       "smoke": false
     }
   ]
