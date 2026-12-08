@@ -1,0 +1,14 @@
+{
+  "slug": "cocoa-pavilion",
+  "name": "Cocoa Pavilion",
+  "note": "Warm mugs of cocoa are served from a little open porch in the town square.",
+  "x": 60,
+  "y": 64,
+  "width": 185,
+  "height": 135,
+  "wall": "#b5794a",
+  "roof": "#2f6f8f",
+  "icing": "#fdf6e8",
+  "candy": "#f2b134",
+  "smoke": false
+}

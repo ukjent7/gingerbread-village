@@ -1,0 +1,14 @@
+{
+  "slug": "sugar-mill",
+  "name": "The Sugar Mill",
+  "note": "Sugar cane is crushed into golden syrup inside the tall stone mill.",
+  "x": 38,
+  "y": 28,
+  "width": 175,
+  "height": 185,
+  "wall": "#f0e3cf",
+  "roof": "#e0559a",
+  "icing": "#fdf6e8",
+  "candy": "#8a5a30",
+  "smoke": true
+}

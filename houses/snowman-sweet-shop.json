@@ -1,0 +1,14 @@
+{
+  "slug": "snowman-sweet-shop",
+  "name": "Snowman Sweet Shop",
+  "note": "A cheerful snowman hands out peppermint sticks and candy canes to every passerby.",
+  "x": 84,
+  "y": 65,
+  "width": 170,
+  "height": 125,
+  "wall": "#e8d7b8",
+  "roof": "#3f7d5a",
+  "icing": "#fdf6e8",
+  "candy": "#e0559a",
+  "smoke": false
+}

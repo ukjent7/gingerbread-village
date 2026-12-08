@@ -7,7 +7,8 @@
 (function () {
   "use strict";
 
-  var FIELD = { left: 0, right: 1000, top: 300, base: 540, depth: 70 };
+  var FIELD = { left: 0, right: 1000, top: 300, base: 545, depth: 150 };
+  var SCALE = 0.72;
   var MANIFEST = "houses/manifest.json";
 
   function el(name, attrs, parent) {
@@ -20,9 +21,10 @@
   }
 
   function groundY(yPercent) {
-    // y is the depth of the house: 20 is far back, 85 is near the road.
+    // y is the depth of the house: 20 is far back and higher on the field,
+    // 85 stands right by the road.
     var t = (Math.max(20, Math.min(85, yPercent)) - 20) / 65;
-    return FIELD.base - t * FIELD.depth;
+    return FIELD.base - (1 - t) * FIELD.depth;
   }
 
   function drawSky(svg) {
@@ -64,8 +66,8 @@
   }
 
   function drawHouse(svg, house) {
-    var w = house.width;
-    var h = house.height;
+    var w = house.width * SCALE;
+    var h = house.height * SCALE;
     var x = (house.x / 100) * FIELD.right;
     var bottom = groundY(house.y);
     var top = bottom - h;

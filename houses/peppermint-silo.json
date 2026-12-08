@@ -1,0 +1,14 @@
+{
+  "slug": "peppermint-silo",
+  "name": "Peppermint Silo",
+  "note": "Inside the striped silo, peppermint drops are harvested and stored until the candy canes are made.",
+  "x": 62,
+  "y": 31,
+  "width": 160,
+  "height": 200,
+  "wall": "#e8eef7",
+  "roof": "#c22b3f",
+  "icing": "#fdf6e8",
+  "candy": "#c22b3f",
+  "smoke": false
+}

@@ -1,0 +1,14 @@
+{
+  "slug": "gingerbread-bakery",
+  "name": "The Great Gingerbread Bakery",
+  "note": "Warm ovens bake gingerbread loaves while the baker shapes gingerbread towns.",
+  "x": 12,
+  "y": 63,
+  "width": 215,
+  "height": 175,
+  "wall": "#c98a4b",
+  "roof": "#7b3f2a",
+  "icing": "#fdf6e8",
+  "candy": "#f2b134",
+  "smoke": true
+}

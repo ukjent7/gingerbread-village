@@ -1,0 +1,14 @@
+{
+  "slug": "candy-cane-cottage",
+  "name": "Candy Cane Cottage",
+  "note": "Candy canes climb the roof while gingerbread friends warm their mittens by the fire.",
+  "x": 86,
+  "y": 29,
+  "width": 195,
+  "height": 140,
+  "wall": "#d9a066",
+  "roof": "#b3273f",
+  "icing": "#fdf6e8",
+  "candy": "#b3273f",
+  "smoke": false
+}

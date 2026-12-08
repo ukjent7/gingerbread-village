@@ -1,0 +1,14 @@
+{
+  "slug": "frosting-factory",
+  "name": "Frosting Factory",
+  "note": "Sugar-sweet nozzles pipe ribbon frosting onto every passing gingerbread cake.",
+  "x": 36,
+  "y": 66,
+  "width": 230,
+  "height": 150,
+  "wall": "#f6e7d2",
+  "roof": "#7a4b8f",
+  "icing": "#fdf6e8",
+  "candy": "#5cc8d8",
+  "smoke": false
+}
