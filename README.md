@@ -79,3 +79,6 @@ python3 tools/check_village.py     # validate every house
 
 Both run in CI as well, so a house that breaks the schema fails the build
 instead of silently disappearing from the page.
+## Contributing
+
+Contributions are welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md) for the branch and pull-request workflow, commit message conventions, and local preview instructions. By participating in this project, you agree to follow our [Code of Conduct](CODE_OF_CONDUCT.md).
